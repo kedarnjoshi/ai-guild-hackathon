@@ -12,43 +12,38 @@ function App() {
   const [isSearching, setIsSearching] = useState(false);
   const [messages, setMessages] = useState([]);
 
-  const navItems = ['Extract', 'Merge', 'Compress', 'Convert', 'Annotate'];
+  const navItems = ['Guidelines', 'Contacts', 'Phases', 'About'];
 
   const suggestions = [
     {
       id: 1,
-      title: "PDF Extractor Pro",
-      description: "Extract text, images, and tables with AI precision",
-      category: "Extraction",
-      icon: "🔍",
+      title: 'Human Research & Ethics',
+      description: 'Interviews, surveys, consent forms, HREC approval — what you need and when',
+      category: 'Ethics',
+      icon: '�',
     },
     {
       id: 2,
-      title: "PDF Merge Master",
-      description: "Combine multiple PDFs with custom page ordering",
-      category: "Merging",
-      icon: "🔗",
+      title: 'Data Management',
+      description: 'GDPR, data classification, storage, DMP, and 4TU repository',
+      category: 'Data',
+      icon: '�️',
     },
     {
       id: 3,
-      title: "PDF Compressor",
-      description: "Reduce file size by up to 80% with quality preservation",
-      category: "Compression",
-      icon: "📦",
-    }
+      title: 'External Collaboration',
+      description: 'NDAs, IP agreements, industry partners, and funding proposals',
+      category: 'Contracts',
+      icon: '🤝',
+    },
   ];
 
   useEffect(() => {
     if (isSearching) return;
-
     const handleScroll = () => {
-      const scrollPosition = window.scrollY;
-      const windowHeight = window.innerHeight;
-      
-      setIsScrolled(scrollPosition > 150);
-      setShowSuggestions(scrollPosition > windowHeight * 1.5);
+      setIsScrolled(window.scrollY > 150);
+      setShowSuggestions(window.scrollY > window.innerHeight * 1.5);
     };
-
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, [isSearching]);
@@ -56,33 +51,17 @@ function App() {
   const handleSearch = (e) => {
     e.preventDefault();
     if (!searchQuery.trim()) return;
-    
     setIsSearching(true);
-    setMessages([{
-      id: Date.now(),
-      text: searchQuery,
-      sender: 'user',
-      timestamp: new Date()
-    }]);
+    setMessages([{ id: Date.now(), text: searchQuery, sender: 'user', timestamp: new Date() }]);
   };
 
   const handleSuggestionClick = (suggestion) => {
     setIsSearching(true);
-    setMessages([{
-      id: Date.now(),
-      text: `I'm interested in ${suggestion.title}`,
-      sender: 'user',
-      timestamp: new Date()
-    }]);
+    setMessages([{ id: Date.now(), text: `Tell me about: ${suggestion.title}`, sender: 'user', timestamp: new Date() }]);
   };
 
   const handleSendMessage = (messageText) => {
-    setMessages(prev => [...prev, {
-      id: Date.now(),
-      text: messageText,
-      sender: 'user',
-      timestamp: new Date()
-    }]);
+    setMessages(prev => [...prev, { id: Date.now(), text: messageText, sender: 'user', timestamp: new Date() }]);
   };
 
   const handleBack = () => {
@@ -94,37 +73,27 @@ function App() {
 
   return (
     <div className="App">
-      {/* Solid background that's always visible */}
       <div className="background-solid" />
-      
-      {/* Threads effect */}
       <div className="threads-wrapper">
-        <Threads 
-          color={[0.45, 0.5, 0.65]}
-          amplitude={0.8}
-          distance={0.3}
-          enableMouseInteraction={false}
-        />
+        <Threads color={[0.3, 0.5, 0.8]} amplitude={0.8} distance={0.3} enableMouseInteraction={false} />
       </div>
-      
+
       <nav className="navbar">
         <div className="nav-left">
           <div className="logo">
-            <span className="logo-icon">📄</span>
-            <span className="logo-text">PDFWorks</span>
+            <span className="logo-icon">�</span>
+            <span className="logo-text">PRDW<span style={{ color: '#4a90e2' }}>+</span></span>
           </div>
           <div className="nav-links">
             {navItems.map(item => (
+              // eslint-disable-next-line jsx-a11y/anchor-is-valid
               <a key={item} href="#" className="nav-link">{item}</a>
             ))}
           </div>
         </div>
-        
         <div className="nav-right">
-          <button className="icon-button">🌙</button>
-          <button className="icon-button">⚙️</button>
           {isSearching && (
-            <button className="icon-button" onClick={handleBack}>←</button>
+            <button className="icon-button" onClick={handleBack} title="Back to home">← Back</button>
           )}
         </div>
       </nav>
@@ -133,10 +102,10 @@ function App() {
         <div className="content-wrapper">
           <section className="hero-section">
             <h1 className="hero-title">
-              PDF Tools,<br />Simplified.
+              Research Guidelines,<br />Simplified.
             </h1>
             <p className="hero-subtitle">
-              Extract, merge, compress, and annotate your PDFs instantly.
+              Ask any question about TU Delft's PRDW+ guidelines — get instant answers with the exact sections, timelines, and contacts you need.
             </p>
           </section>
 
@@ -147,16 +116,12 @@ function App() {
                 <input
                   type="text"
                   className="search-input"
-                  placeholder="Search PDF tools, features, or help..."
+                  placeholder="e.g. I'm doing interviews for my MSc thesis…"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                 />
-                <button 
-                  type="submit" 
-                  className="search-button"
-                  disabled={!searchQuery.trim()}
-                >
-                  Search
+                <button type="submit" className="search-button" disabled={!searchQuery.trim()}>
+                  Ask
                 </button>
               </div>
             </form>
@@ -169,17 +134,11 @@ function App() {
                 <input
                   type="text"
                   className="search-input"
-                  placeholder="Search..."
+                  placeholder="Ask about PRDW+…"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                 />
-                <button 
-                  type="submit" 
-                  className="search-button small"
-                  disabled={!searchQuery.trim()}
-                >
-                  Go
-                </button>
+                <button type="submit" className="search-button small" disabled={!searchQuery.trim()}>Ask</button>
               </div>
             </form>
           </div>
@@ -187,13 +146,13 @@ function App() {
           <div className="scroll-gap">
             <div className="scroll-indicator">
               <span className="scroll-arrow">↓</span>
-              <p>Scroll for more tools</p>
+              <p>Common topics</p>
               <span className="scroll-arrow">↓</span>
             </div>
           </div>
 
           <section className={`suggestions-section ${showSuggestions ? 'visible' : ''}`}>
-            <h2 className="section-title">Popular PDF Tools</h2>
+            <h2 className="section-title">Common Research Questions</h2>
             <div className="suggestions-grid">
               {suggestions.map(suggestion => (
                 <SuggestionCard
@@ -210,7 +169,7 @@ function App() {
         </div>
       ) : (
         <main className="chat-page">
-          <ChatInterface 
+          <ChatInterface
             messages={messages}
             onSendMessage={handleSendMessage}
             searchQuery={searchQuery}

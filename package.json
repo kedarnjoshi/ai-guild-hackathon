@@ -1,7 +1,14 @@
 {
+  "name": "prdw-assistant-server",
+  "version": "1.0.0",
+  "description": "PRDW+ Research Assistant API - wraps Ollama with structured knowledge base",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
   "dependencies": {
-    "@react-three/fiber": "^9.5.0",
-    "ogl": "^1.0.11",
-    "three": "^0.183.0"
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
   }
 }

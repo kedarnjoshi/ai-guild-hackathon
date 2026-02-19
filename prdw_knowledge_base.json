@@ -1,0 +1,1339 @@
+{
+  "metadata": {
+    "source": "TU Delft PRDW+ v1.1",
+    "updated": "2025-02-19",
+    "description": "Extended Personal Research Data Workflow - structured knowledge base for AI assistant"
+  },
+
+  "research_phases": [
+    {
+      "id": "identification",
+      "name": "Identification",
+      "stage": "preparation",
+      "action": "BE AWARE",
+      "description": "Identify research project and funding sources. Be aware of risks to Human Research Subjects and possible mitigations. Construct a rough timeline. Consider redesigning research to reduce risks if time is limited.",
+      "key_tasks": [
+        "Identify potential risks to Human Research Subjects",
+        "Consider possible mitigations",
+        "Be aware of voluntary research standards",
+        "Consider budget needs",
+        "Construct rough timeline for addressing risks"
+      ]
+    },
+    {
+      "id": "proposal",
+      "name": "Proposal",
+      "stage": "preparation",
+      "action": "DEMONSTRATE AWARENESS",
+      "description": "Demonstrate that you have identified potential risks, considered mitigations, and outlined how these can be dealt with. Show how you will communicate risks to participants. Identify any specific expertise needed.",
+      "key_tasks": [
+        "Articulate identified risks",
+        "Outline mitigation approaches",
+        "Show how risks will be communicated to participants",
+        "Identify specific expertise needed"
+      ]
+    },
+    {
+      "id": "approval",
+      "name": "Approval",
+      "stage": "active",
+      "action": "SET UP AGREEMENTS",
+      "description": "Approach contract manager or legal advisor to set up contracts such as Data-sharing Agreements or Informed Consent. Be ready with Data Classification and Data Management details. Bring in any specific expertise.",
+      "key_tasks": [
+        "Set up necessary contracts",
+        "Prepare Data Classification details",
+        "Prepare Data Management details",
+        "Bring in external expertise if needed"
+      ]
+    },
+    {
+      "id": "planning_setup",
+      "name": "Planning/Set-up",
+      "stage": "active",
+      "action": "OBTAIN PERMITS",
+      "description": "Obtain any required permits and permissions before collecting research data. Consult this guide for detailed information on each mitigation.",
+      "key_tasks": [
+        "Obtain all required permits and permissions",
+        "Finalize agreements before data collection begins"
+      ]
+    },
+    {
+      "id": "execution",
+      "name": "Execution",
+      "stage": "active",
+      "action": "MANAGE AGREEMENTS",
+      "description": "Honour contractual agreements in data management agreements and Informed Consent. The Responsible Researcher (or thesis supervisor for Master's projects) oversees this.",
+      "key_tasks": [
+        "Honour all contractual agreements",
+        "Follow Informed Consent commitments",
+        "Regular review of DMP and agreements"
+      ]
+    },
+    {
+      "id": "dissemination",
+      "name": "Dissemination",
+      "stage": "active",
+      "action": "MANAGE AGREEMENTS",
+      "description": "When disseminating findings and making data available, honour all contractual agreements. Regular review of DMP may be required.",
+      "key_tasks": [
+        "Honour agreements when publishing",
+        "Follow data sharing commitments",
+        "Review DMP as needed"
+      ]
+    },
+    {
+      "id": "archiving",
+      "name": "Archiving",
+      "stage": "post_project",
+      "action": "MANAGE AGREEMENTS",
+      "description": "Commitments to volunteers remain after project ends. Oversee execution of contracts including when team members move elsewhere.",
+      "key_tasks": [
+        "Continue honouring agreements",
+        "Ensure continuity when team members leave",
+        "Review DMP until data deleted"
+      ]
+    },
+    {
+      "id": "data_access_reuse",
+      "name": "Data Access/Reuse",
+      "stage": "post_project",
+      "action": "MANAGE AGREEMENTS",
+      "description": "Implement DMP including observing Data Classifications and honouring Data Management Agreements. Ongoing actions required.",
+      "key_tasks": [
+        "Observe Data Classifications",
+        "Honour Data Management Agreements",
+        "Review DMP until data deleted"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation",
+      "stage": "post_project",
+      "action": "REFLECT",
+      "description": "Assess how you dealt with legal and ethical PRDW+ requirements. Identify gaps and improvements for next time.",
+      "key_tasks": [
+        "Assess PRDW+ compliance",
+        "Identify gaps in expertise",
+        "Note issues to address earlier next time"
+      ]
+    }
+  ],
+
+  "risk_categories": [
+    {
+      "id": "partners_collaboration",
+      "name": "Partners & Collaboration",
+      "question": "Is there anything about my funder, internship provider or research partner that participants should be aware of? For example, might there be repercussions if my partners see the raw data?",
+      "relevant_items": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 33, 34]
+    },
+    {
+      "id": "location_risks",
+      "name": "Location Risks",
+      "question": "Does the location of my research (physical or online) bring any potential risks? For example might it put participants at risk from a non-democratic regime? Does it influence what is considered reasonable compensation?",
+      "relevant_items": [22, 30, 31, 44, 45]
+    },
+    {
+      "id": "participant_risks",
+      "name": "Participant Risks",
+      "question": "Are there any possible risks specific to my participants? For example, are they legally able to provide informed consent? Might my research risk triggering an investigation of them by an authority?",
+      "relevant_items": [21, 22, 24, 25, 26, 44]
+    },
+    {
+      "id": "recruiting_participants",
+      "name": "Recruiting Participants",
+      "question": "Is it OK for me to use that old conference attendance list to recruit participants? Or is there some legal or customary entity I have to go through to contact my participants?",
+      "relevant_items": [1, 21, 22, 25, 45]
+    },
+    {
+      "id": "subject_matter",
+      "name": "Subject Matter",
+      "question": "Does my research need Medical Ethics approval? Could the research potentially put my participants in physical or emotional danger?",
+      "relevant_items": [24, 25, 26, 27, 28, 29, 30]
+    },
+    {
+      "id": "research_methods",
+      "name": "Research Methods",
+      "question": "Might my participants object to something I'm doing? Am I observing them without them knowing? Did the participants agree for a dataset to be reused?",
+      "relevant_items": [21, 25, 26, 38]
+    },
+    {
+      "id": "data_privacy",
+      "name": "Data and Privacy",
+      "question": "What kinds of problems could participants face if their identity was linked to the data they are providing? Am I potentially putting them in danger even after the research has been published?",
+      "relevant_items": [13, 14, 15, 16, 17, 21, 26, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+    }
+  ],
+
+  "mitigation_categories": [
+    {
+      "id": "voluntary_research_standards",
+      "name": "Voluntary Research Standards",
+      "description": "Ethical demands from funding bodies and professional standards in Codes of Conduct.",
+      "subcategories": [
+        {"id": "dei", "name": "Diversity, Equity & Inclusion", "items": [1]},
+        {"id": "impact", "name": "Routes to Impact", "items": [2, 3, 4]},
+        {"id": "professional", "name": "Professional Standards", "items": [5, 6]}
+      ]
+    },
+    {
+      "id": "research_expertise",
+      "name": "Research Expertise",
+      "description": "Expertise in working with Human Research Subjects.",
+      "subcategories": [
+        {"id": "seeking", "name": "Seeking Expertise", "items": [7]},
+        {"id": "building", "name": "Building Expertise", "items": [8]}
+      ]
+    },
+    {
+      "id": "agreements",
+      "name": "Agreements",
+      "description": "Legal agreements with partners and data providers for data ownership, management and access.",
+      "subcategories": [
+        {"id": "data_ownership_ip", "name": "Data Ownership, Security & IP", "items": [9, 10, 11, 12]},
+        {"id": "data_management_agreements", "name": "Data Management Agreements", "items": [13, 14, 15, 16, 17]},
+        {"id": "organizational", "name": "Organizational Agreements", "items": [18, 19, 20]},
+        {"id": "informed_consent", "name": "Informed Consent", "items": [21]}
+      ]
+    },
+    {
+      "id": "permits_permissions",
+      "name": "Permits & Permissions",
+      "description": "Legally or ethically required permits for research.",
+      "subcategories": [
+        {"id": "local_legislation", "name": "Local Legislation", "items": [22]},
+        {"id": "partner_interests", "name": "Interests/Motivations Partners", "items": [23]},
+        {"id": "human_subjects", "name": "Human Research Subjects", "items": [24, 25, 26]},
+        {"id": "health_safety", "name": "Health, Safety & Security", "items": [27, 28, 29, 30, 31]},
+        {"id": "data_access", "name": "Managing Data Access", "items": [32, 33, 34, 35, 36, 37, 38, 39, 40]}
+      ]
+    },
+    {
+      "id": "research_management",
+      "name": "Research Management & Administration",
+      "description": "Procedures for implementing agreements and ensuring legal compliance.",
+      "subcategories": [
+        {"id": "budget", "name": "Costings, Budget & Finance", "items": [41, 42, 43, 44]},
+        {"id": "executing", "name": "Executing Agreements", "items": [45, 46, 47, 48, 49]}
+      ]
+    }
+  ],
+
+  "items": [
+    {
+      "id": 1,
+      "name": "DE&I (Diversity, Equality and Inclusion)",
+      "is_prdw_plus": true,
+      "category": "voluntary_research_standards",
+      "subcategory": "dei",
+      "summary": "If applying for Horizon Europe funding, addressing gender inequality in R&I is mandatory. May influence research design including volunteer groups.",
+      "what_is_it": "Specific action needed to overcome persisting gender gaps and inequalities in research and innovation.",
+      "what_does_it_involve": "Contact the EU Funding team at Innovation and Impact Centre (I&IC) for funding advice. Contact TU Delft D&I Office or faculty D&I Officer for D&I advice.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Section 9 of Horizon Europe Programme Guide",
+        "I&IC workflow for research proposals",
+        "TU Delft D&I Office, Board, and Faculty Diversity Officers"
+      ],
+      "contacts": ["I&IC EU Funding team", "TU Delft D&I Office", "Faculty D&I Officer"],
+      "relevant_phases": ["identification", "proposal"],
+      "relevant_risks": ["recruiting_participants"],
+      "triggers": ["horizon_europe", "eu_funding", "gender", "diversity", "inclusion", "equality"]
+    },
+    {
+      "id": 2,
+      "name": "Impact Plan",
+      "is_prdw_plus": false,
+      "category": "voluntary_research_standards",
+      "subcategory": "impact",
+      "summary": "Basic component of Horizon Europe funding applications. Ensure Impact Plan does not conflict with data management or risk mitigation measures.",
+      "what_is_it": "Horizon Europe requires a section outlining planned communication, dissemination and exploitation activities to achieve expected impact.",
+      "what_does_it_involve": "An outline plan for dissemination (public disclosure of results) and exploitation (use of results in further R&I activities).",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Section 14 of Horizon Europe Programme Guide",
+        "I&IC workflow for research proposals"
+      ],
+      "contacts": ["I&IC"],
+      "relevant_phases": ["proposal"],
+      "relevant_risks": [],
+      "triggers": ["horizon_europe", "eu_funding", "impact", "dissemination", "exploitation"]
+    },
+    {
+      "id": 3,
+      "name": "Openness in Science & Technology",
+      "is_prdw_plus": false,
+      "category": "voluntary_research_standards",
+      "subcategory": "impact",
+      "summary": "For Horizon Europe or NWO funding, some open science practices are mandatory. Ensure openness does not conflict with data management or risk mitigation.",
+      "what_is_it": "Open science practices to share knowledge and tools widely. Mandatory: Open Access publishing, FAIR data. Recommended: Citizen Science, open peer review.",
+      "what_does_it_involve": "Mandatory: Open Access publishing, FAIR data, metadata, data access. Recommended: Citizen Science, open peer review, other open outputs.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Section 16 of Horizon Europe Programme Guide",
+        "I&IC workflow for research proposals",
+        "Faculty Data Steward for FAIR data",
+        "TU Delft Open Publishing at Library@tudelft.nl"
+      ],
+      "contacts": ["I&IC", "Faculty Data Steward", "TU Delft Open Publishing (Library@tudelft.nl)"],
+      "relevant_phases": ["proposal", "dissemination"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["open_access", "open_science", "fair_data", "nwo", "horizon_europe", "publishing"]
+    },
+    {
+      "id": 4,
+      "name": "DNSH (Do No Significant Harm)",
+      "is_prdw_plus": true,
+      "category": "voluntary_research_standards",
+      "subcategory": "impact",
+      "summary": "For Horizon Europe, you can optionally include evidence your work will not cause significant environmental harm.",
+      "what_is_it": "Relates to six environmental objectives: climate change, water/marine resources, circular economy, pollution, biodiversity/ecosystems.",
+      "what_does_it_involve": "In Horizon Europe Proposals (part B) applicants can include evidence the research will DNSH.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["Section 15 of Horizon Europe Programme Guide"],
+      "contacts": ["I&IC"],
+      "relevant_phases": ["proposal"],
+      "relevant_risks": [],
+      "triggers": ["horizon_europe", "environment", "sustainability", "dnsh", "harm"]
+    },
+    {
+      "id": 5,
+      "name": "European Code of Conduct for Research Integrity (ALLEA Code)",
+      "is_prdw_plus": false,
+      "category": "voluntary_research_standards",
+      "subcategory": "professional",
+      "summary": "Required for Horizon Europe funding. Defines 4 principles and 46 good research practices.",
+      "what_is_it": "The ALLEA Code defines four principles of research integrity and 46 good research practices.",
+      "what_does_it_involve": "Practices relate to: research environment, training/supervision/mentoring, research procedures/data, collaborative working, publication/dissemination, peer review.",
+      "timeline": "Not applicable.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["European Code of Conduct for Research Integrity (ALLEA Code)"],
+      "contacts": [],
+      "relevant_phases": ["identification", "proposal", "execution"],
+      "relevant_risks": [],
+      "triggers": ["allea", "research_integrity", "horizon_europe", "code_of_conduct"]
+    },
+    {
+      "id": 6,
+      "name": "Netherlands Code of Conduct for Research Integrity (NCCRI)",
+      "is_prdw_plus": false,
+      "category": "voluntary_research_standards",
+      "subcategory": "professional",
+      "summary": "Required for NWO funding. Defines 5 principles, 61 standards, and 21 duties of care.",
+      "what_is_it": "The NCCRI defines five principles, 61 standards for good research practices and 21 institutional duties of care.",
+      "what_does_it_involve": "Standards relate to: research design/conduct, reporting results, research assessment, peer review, communication.",
+      "timeline": "Not applicable.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["Netherlands Code of Conduct for Research Integrity"],
+      "contacts": [],
+      "relevant_phases": ["identification", "proposal", "execution"],
+      "relevant_risks": [],
+      "triggers": ["nccri", "nwo", "dutch", "netherlands", "research_integrity", "code_of_conduct"]
+    },
+    {
+      "id": 7,
+      "name": "External Research Ethics Expertise",
+      "is_prdw_plus": false,
+      "category": "research_expertise",
+      "subcategory": "seeking",
+      "summary": "If your research is outside your expertise area, seek existing expertise. Many funders require specific advisory expertise for projects with ethical dimensions.",
+      "what_is_it": "Expertise in methodologies for research with Human Research Subjects, brought into the team or through consultation during proposal development.",
+      "what_does_it_involve": "Sources: supervisor/mentor/peers, Data Stewards, TU Delft Ethics Review Board/HREC members, external advisors/consultants, Scholarly/Professional Associations, scholarly literature.",
+      "timeline": "Not applicable.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Journal: Science and Engineering Ethics",
+        "UK Royal Academy of Engineering reports on engineering/research ethics"
+      ],
+      "contacts": ["Supervisor/mentor", "Faculty Data Steward", "TU Delft Ethics Review Board", "HREC members"],
+      "relevant_phases": ["identification", "proposal", "approval"],
+      "relevant_risks": ["subject_matter", "participant_risks"],
+      "triggers": ["ethics_expertise", "advisor", "consultant", "sensitive_research", "complex_ethics"]
+    },
+    {
+      "id": 8,
+      "name": "Training in Research Ethics",
+      "is_prdw_plus": false,
+      "category": "research_expertise",
+      "subcategory": "building",
+      "summary": "Various opportunities to build your own expertise in research ethics at TU Delft.",
+      "what_is_it": "Practical expertise in research ethics can bring specific skill to research partnerships and consortia.",
+      "what_does_it_involve": "Opportunities: Master's classes in research methods, Library online training (Personal Data & Human Subjects in Research), joining TU Delft Ethics Review Board.",
+      "timeline": "Not applicable.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "TU Delft Library online training: Personal Data & Human Subjects in Research",
+        "UK Epigeum platform: online courses in Research Ethics"
+      ],
+      "contacts": ["TU Delft Library"],
+      "relevant_phases": ["identification"],
+      "relevant_risks": [],
+      "triggers": ["training", "learning", "course", "ethics_training", "research_methods"]
+    },
+    {
+      "id": 9,
+      "name": "Intellectual Property (IP) Ownership",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "data_ownership_ip",
+      "summary": "IP in research projects is covered by collaboration agreements. May require patent registration. TU Delft has rights over IP created by employees.",
+      "what_is_it": "IP includes inventions, publications, drawings, models, brands, designs, software. Governed by IPRs including copyright, patent rights, trademark rights. TU Delft employees must report IP created through their work.",
+      "what_does_it_involve": "Contractual agreements via contract managers. Registering IP via TU Delft Inventor Portal using Invention Disclosure Form (IDF).",
+      "timeline": "Varies significantly as IP can be part of many agreement types.",
+      "how_to_reduce_timeline": "Factors: complexity of situation, whether advisors involved in time, project maturity.",
+      "tools_guides": [
+        "I&IC workflow for research proposals",
+        "TU Delft Inventor Portal (use EduVPN off-campus)"
+      ],
+      "contacts": ["Faculty Contract Manager", "IP Department", "I&IC"],
+      "relevant_phases": ["identification", "proposal", "approval"],
+      "relevant_risks": ["partners_collaboration"],
+      "recommendation": "Contact Faculty Contract Manager early in Identification phase to assess timelines for complex contracts.",
+      "triggers": ["intellectual_property", "ip", "patent", "invention", "copyright", "trademark"]
+    },
+    {
+      "id": 10,
+      "name": "Non-Disclosure Agreement (NDA)",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "data_ownership_ip",
+      "summary": "Confidentiality agreements for existing or newly collected data. May require written confirmation from other parties before publishing, including Master's theses.",
+      "what_is_it": "Other parties must clearly indicate which information is confidential, how long obligations last, and mark confidential information appropriately.",
+      "what_does_it_involve": "Can involve researchers or students in collaborative research/internships. Only TU Delft authorized representatives can sign. TU examiners must still access materials for examination.",
+      "timeline": "2 weeks to several months.",
+      "how_to_reduce_timeline": "Factors: complexity, advisor involvement timing, project maturity.",
+      "tools_guides": [
+        "Faculty Contract Managers (for staff)",
+        "Faculty Internship Office (for students)"
+      ],
+      "contacts": ["Faculty Contract Manager", "Faculty Internship Office"],
+      "relevant_phases": ["identification", "proposal", "approval"],
+      "relevant_risks": ["partners_collaboration"],
+      "recommendation": "Contact Faculty Contract Manager early in Identification phase.",
+      "triggers": ["nda", "non_disclosure", "confidentiality", "confidential", "proprietary", "secret"]
+    },
+    {
+      "id": 11,
+      "name": "IP Rights Transfer Agreement (including internships)",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "data_ownership_ip",
+      "summary": "When student research is done with an external internship provider, IP ownership transfers to the provider. Student retains copyright on reports and can be named as co-inventor.",
+      "what_is_it": "Details which IP is transferred to whom and breach consequences. Must be in place for internships unless otherwise agreed.",
+      "what_does_it_involve": "Faculty templates and guidelines available. Only TU Delft authorized representatives can sign.",
+      "timeline": "Few weeks to several months.",
+      "how_to_reduce_timeline": "Factors: complexity, advisor involvement timing, project maturity.",
+      "tools_guides": ["Faculty Contract Manager for templates and advice"],
+      "contacts": ["Faculty Contract Manager"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["partners_collaboration"],
+      "recommendation": "Contact Faculty Contract Manager early in Identification phase.",
+      "triggers": ["ip_transfer", "internship", "student_ip", "rights_transfer", "graduation"]
+    },
+    {
+      "id": 12,
+      "name": "Benefit-sharing Agreement (Nagoya Protocol)",
+      "is_prdw_plus": true,
+      "category": "agreements",
+      "subcategory": "data_ownership_ip",
+      "summary": "Required for use of genetic resources from countries that ratified UN Convention on Biological Diversity. Benefits must accrue to providing countries.",
+      "what_is_it": "Framework to regulate access to genetic resources and promote fair sharing of benefits from their utilization.",
+      "what_does_it_involve": "Use LabServant's Nagoya Protocol Registration module. Consult HSE Biosafety contact. Material Transfer Agreement needed for genetic resources.",
+      "timeline": "No specific advice, involves external and internal parties.",
+      "how_to_reduce_timeline": "Not needed if source country hasn't ratified Nagoya Protocol or has no entry requirements. 'Country of Origin' means the original country.",
+      "tools_guides": [
+        "LabServant Nagoya Protocol Registration module",
+        "LabServant guidance documents (Docs > Safety Docs)"
+      ],
+      "contacts": ["HSE Biosafety contact", "Faculty HSE expert"],
+      "relevant_phases": ["identification", "proposal", "approval"],
+      "relevant_risks": ["partners_collaboration"],
+      "triggers": ["nagoya", "genetic_resources", "biological", "benefit_sharing", "biodiversity"]
+    },
+    {
+      "id": 13,
+      "name": "Data Processing Agreement (DPA)",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "data_management_agreements",
+      "summary": "Required when processing personal data with a third party's support. The data controller determines why/how data is processed; the processor acts on behalf of the controller.",
+      "what_is_it": "Formal contractual arrangements covering data processing activity, including what happens to data when contract terminates. Typical processor activity: cloud storage.",
+      "what_does_it_involve": "Must include: subject/duration of processing, nature/purpose, type of personal data, categories of data subjects, rights/obligations of both parties.",
+      "timeline": "4 weeks to 6 months depending on partner type, project scope, transfer mechanisms, foreign laws, data sensitivity.",
+      "how_to_reduce_timeline": "Involve the right specialist at the right time. Delays often from ensuring adequate protection outside EEA. Can eliminate DPA need by sharing only anonymous data (but ensure truly anonymous, not pseudonymous).",
+      "tools_guides": [
+        "EC Q&A: What is a data controller or processor?",
+        "TU Delft Privacy Team templates",
+        "EC Adequacy Decision overview"
+      ],
+      "contacts": ["Privacy Team (privacy-tud@tudelft.nl)", "Faculty Contract Manager", "Faculty Data Steward"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["partners_collaboration", "data_privacy"],
+      "triggers": ["data_processing", "dpa", "processor", "controller", "third_party_data", "cloud_storage"]
+    },
+    {
+      "id": 14,
+      "name": "Joint Controller Agreement (JCA)",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "data_management_agreements",
+      "summary": "Required when jointly determining with another organization how personal data should be processed. Main aspects must be communicated to data subjects.",
+      "what_is_it": "Formal agreement for joint determination of why/how personal data is processed. Based on assumption that a main collaboration agreement already exists.",
+      "what_does_it_involve": "TU Delft JCA template used for specific commitments on personal data processing, on top of existing collaboration agreement.",
+      "timeline": "4 weeks to 6 months depending on partner type, project scope, transfer mechanisms, foreign laws, data sensitivity.",
+      "how_to_reduce_timeline": "Same as DPA. Can eliminate need by sharing only truly anonymous data.",
+      "tools_guides": [
+        "EC Q&A: What is a data controller or processor?",
+        "TU Delft Privacy Team JCA templates",
+        "EC Adequacy Decision overview"
+      ],
+      "contacts": ["Privacy Team (privacy-tud@tudelft.nl)", "Faculty Contract Manager", "Faculty Data Steward"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["partners_collaboration", "data_privacy"],
+      "triggers": ["joint_controller", "jca", "joint_processing", "co_controller", "shared_data"]
+    },
+    {
+      "id": 15,
+      "name": "Data Sharing Agreements",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "data_management_agreements",
+      "summary": "Different types for different purposes: PDEA (bidirectional), PDTA (one-way), NDA, MTA (materials), DUA (data use), EULA (end user licence).",
+      "what_is_it": "Protect data providers from misuse and avoid misunderstandings. Process varies by country, data type, and parties involved.",
+      "what_does_it_involve": "Consult Privacy Team and/or Faculty Contract Manager. Consider: specific roles of researchers/institutions in data handling, and the countries involved.",
+      "timeline": "4 weeks to 6 months depending on partner type, scope, transfer mechanisms, foreign laws, data sensitivity.",
+      "how_to_reduce_timeline": "Involve the right specialist at the right time.",
+      "tools_guides": [
+        "Faculty Contract Manager",
+        "Faculty HSE expert (for MTAs for biological materials)",
+        "Faculty Data Steward"
+      ],
+      "contacts": ["Faculty Contract Manager", "Privacy Team", "Faculty Data Steward", "Faculty HSE expert"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["partners_collaboration", "data_privacy"],
+      "triggers": ["data_sharing", "mta", "dua", "eula", "transfer", "exchange", "sharing_data"]
+    },
+    {
+      "id": 16,
+      "name": "Personal Data Exchange Agreement (PDEA)",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "data_management_agreements",
+      "summary": "Required when two parties share personal data bidirectionally for independent purposes (each party is an Independent Data Controller).",
+      "what_is_it": "Formal contract documenting what data is shared between controllers and how it can be used.",
+      "what_does_it_involve": "Personal data exchanged between collaborating parties for purposes detailed in the agreement.",
+      "timeline": "4 weeks to 6 months.",
+      "how_to_reduce_timeline": "Involve right specialists. Delays from EEA adequacy issues. Can eliminate by sharing only truly anonymous data.",
+      "tools_guides": [
+        "TU Delft Privacy Team PDEA templates",
+        "EC Adequacy Decision overview"
+      ],
+      "contacts": ["Privacy Team (privacy-tud@tudelft.nl)", "Faculty Data Steward"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["partners_collaboration", "data_privacy"],
+      "triggers": ["pdea", "data_exchange", "bidirectional", "two_way_sharing"]
+    },
+    {
+      "id": 17,
+      "name": "Personal Data Transfer Agreement (PDTA)",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "data_management_agreements",
+      "summary": "Required when one party transfers personal data to another. TU Delft template under development.",
+      "what_is_it": "Formal contract documenting what data is transferred and how it can be used.",
+      "what_does_it_involve": "Personal data transferred from one party to another for purposes in the agreement.",
+      "timeline": "No specific advice on timing. Template under development.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Consult Privacy Team or Faculty Contract Manager to draft"
+      ],
+      "contacts": ["Privacy Team (privacy-tud@tudelft.nl)", "Faculty Contract Manager"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["partners_collaboration", "data_privacy"],
+      "triggers": ["pdta", "data_transfer", "one_way_transfer", "sending_data"]
+    },
+    {
+      "id": 18,
+      "name": "Collaboration Agreement",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "organizational",
+      "summary": "General terms plus clauses on IP, confidentiality, publication. Where personal data involved, specific clauses on Data Access and Processing required.",
+      "what_is_it": "Covers finance, responsibilities, liabilities, nature of collaboration, plus IP, confidentiality, publication. Requires data access/processing sub-contracts for personal data.",
+      "what_does_it_involve": "Inform advisors of data ownership, data types/risks, special data management needs. Seek advice from Faculty Contract Manager, Legal Advisor, or I&IC.",
+      "timeline": "4 weeks to 12 months or longer depending on complexity.",
+      "how_to_reduce_timeline": "Factors: complexity, advisor involvement timing, project maturity.",
+      "tools_guides": [
+        "Faculty Contract Manager",
+        "I&IC workflow for research proposals"
+      ],
+      "contacts": ["Faculty Contract Manager", "Legal Advisor", "I&IC"],
+      "relevant_phases": ["proposal", "approval"],
+      "relevant_risks": ["partners_collaboration"],
+      "recommendation": "Contact Faculty Contract Manager early in Identification phase.",
+      "triggers": ["collaboration", "partnership", "consortium", "joint_research", "research_partner"]
+    },
+    {
+      "id": 19,
+      "name": "Funding Agreement",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "organizational",
+      "summary": "May include clauses on data ownership, data risks, mitigation for Human Research Subjects, and compliance requirements.",
+      "what_is_it": "Depending on funder, may include data ownership, types/risks, mitigation measures, and compliance requirements.",
+      "what_does_it_involve": "Inform advisors of data issues before approaching them.",
+      "timeline": "4 weeks to 6 months.",
+      "how_to_reduce_timeline": "Factors: complexity, advisor involvement timing, project maturity.",
+      "tools_guides": [
+        "Faculty Contract Manager",
+        "I&IC workflow for research proposals"
+      ],
+      "contacts": ["Faculty Contract Manager", "I&IC"],
+      "relevant_phases": ["proposal", "approval"],
+      "relevant_risks": ["partners_collaboration"],
+      "recommendation": "Contact Faculty Contract Manager early in Identification phase.",
+      "triggers": ["funding", "grant", "funder", "nwo", "horizon_europe", "funding_agreement"]
+    },
+    {
+      "id": 20,
+      "name": "Graduation Agreement (Internship Agreement)",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "organizational",
+      "summary": "Mandatory for all research internships with third parties since Jan 2023. Use UNL template. Ensure data access issues are clear and reflected in Informed Consent.",
+      "what_is_it": "UNL internship agreement created by all Dutch universities with business community and student union. For all internships including work experience and research.",
+      "what_does_it_involve": "Handled by MSc Supervisors and/or Faculty Liaison/Internship Offices. Ensure data access clear, Informed Consent covers data issues, HREC approval obtained before data collection.",
+      "timeline": "2 weeks to 2 months.",
+      "how_to_reduce_timeline": "Factors: complexity, advisor involvement, project maturity.",
+      "tools_guides": [
+        "UNL website for templates (Dutch and English)",
+        "Faculty Internship Office",
+        "Faculty Data Steward"
+      ],
+      "contacts": ["Faculty Internship Office", "MSc Programme Coordinators", "Faculty Data Steward"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["partners_collaboration"],
+      "triggers": ["internship", "graduation", "thesis", "masters", "student_project", "unl"]
+    },
+    {
+      "id": 21,
+      "name": "Informed Consent GDPR/HREC",
+      "is_prdw_plus": false,
+      "category": "agreements",
+      "subcategory": "informed_consent",
+      "summary": "Two aspects: GDPR (consent to data collection/processing/management) and HREC (consent to participate given risks/mitigations). Must be clear, understandable, and freely given.",
+      "what_is_it": "Agreement between Responsible Researcher and Human Research Subjects on conditions for data collection, processing, management. Legally and ethically binding.",
+      "what_does_it_involve": "Communicate clearly about research goals, involvement, potential risks. Materials: Opening Statement, Participant Information, Informed Consent Form. Consult Data Stewards, Privacy Team, HREC.",
+      "timeline": "1 week to 2 months (submitted as part of HREC application). Extended risk projects go to full Committee every 6 weeks.",
+      "how_to_reduce_timeline": "Reduce risk level: choose less vulnerable groups, less sensitive topics, limit location to Netherlands.",
+      "tools_guides": [
+        "HREC web pages for guides and templates",
+        "Faculty Data Steward"
+      ],
+      "contacts": ["Faculty Data Steward", "Privacy Team", "HREC Committee", "Ethics Review Board"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["participant_risks", "recruiting_participants", "research_methods", "data_privacy"],
+      "triggers": ["informed_consent", "consent_form", "participant_information", "gdpr_consent", "volunteer_consent"]
+    },
+    {
+      "id": 22,
+      "name": "(Local) Legislation/Permits",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "local_legislation",
+      "summary": "Research in different countries has different requirements. Familiarize yourself with local Privacy Laws, legality differences, and consent age requirements.",
+      "what_is_it": "When conducting research abroad, identify additional risks and address local legal/ethical needs: formal ethics approval locally, local authorization, showing local benefits.",
+      "what_does_it_involve": "No central process at TU Delft. Responsible Researcher must identify and consult local experts.",
+      "timeline": "Bring a local expert in as early as possible.",
+      "how_to_reduce_timeline": "If research question can be investigated within NL, timescales significantly reduced.",
+      "tools_guides": ["Brief guide to Sources of risk in human research on HREC webpages"],
+      "contacts": ["Local experts in research country"],
+      "relevant_phases": ["identification", "proposal", "planning_setup"],
+      "relevant_risks": ["location_risks", "participant_risks", "recruiting_participants"],
+      "triggers": ["international", "abroad", "foreign", "local_law", "permit", "overseas", "non_eu", "country"]
+    },
+    {
+      "id": 23,
+      "name": "Due Diligence",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "partner_interests",
+      "summary": "When building consortia or working with industry partners, agree on working norms complying with EU/NL law, ECCRI standards and TU Delft policies.",
+      "what_is_it": "Investigation of care before entering agreements. Includes legal/financial status, legislative compliance, ethical standards, process management, capability assessment, Knowledge Security.",
+      "what_does_it_involve": "No central process. Advice from Knowledge Security, HR (pre-screening), Finance (procurement). I&IC for partnerships/consortia.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["I&IC workflow for research proposals"],
+      "contacts": ["Knowledge Security team", "HR", "Finance", "I&IC"],
+      "relevant_phases": ["identification", "proposal"],
+      "relevant_risks": ["partners_collaboration"],
+      "triggers": ["due_diligence", "partner_check", "consortium", "industry_partner", "vetting"]
+    },
+    {
+      "id": 24,
+      "name": "Medical Devices Research/Medical Ethics Committee (MDR/METC)",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "human_subjects",
+      "summary": "Medical/clinical research requires external METC approval, usually through a medical research partner like a University Medical Center.",
+      "what_is_it": "Must comply with EU Charter of Fundamental Rights, European Convention on Human Rights. Covers: medical/clinical trials, medical devices, psychological research, research with injury/infection/stress potential.",
+      "what_does_it_involve": "No central process at TU Delft. Data Stewards can provide insights. HREC members may provide input. Primarily handled by Responsible Researcher and medical research partner.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Brief guide to Sources of risk on HREC webpages",
+        "CCMO website (Central Committee on Research Involving Human Subjects)",
+        "COREON Code of Conduct for Health Research (Dutch)"
+      ],
+      "contacts": ["Faculty Data Steward", "HREC members", "Medical research partner"],
+      "relevant_phases": ["identification", "proposal", "approval", "planning_setup"],
+      "relevant_risks": ["subject_matter", "participant_risks"],
+      "triggers": ["medical", "clinical_trial", "metc", "medical_device", "drug", "vaccine", "health_research", "psychological"]
+    },
+    {
+      "id": 25,
+      "name": "Human Research Ethics Committee (HREC)",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "human_subjects",
+      "summary": "All research with Human Research Subjects data needs HREC approval before data collection. Required by major funders and journals. Most TU Delft research is Minimal Risk.",
+      "what_is_it": "Standard application requires: completed HREC Checklist (signed by Responsible Researcher), Informed Consent materials, approved Data Management Plan. May need additional documentation.",
+      "what_does_it_involve": "Prepare according to HREC webpages guidance. Submit and get approval before approaching participants or obtaining datasets. Submit via LabServant.",
+      "timeline": "1 week to 2 months. Extended risk projects go to full Committee (meets every 6 weeks).",
+      "how_to_reduce_timeline": "Reduce risk: less vulnerable groups, less sensitive topics, limit to Netherlands.",
+      "tools_guides": [
+        "HREC web pages (guides, templates, explanations)",
+        "HREC Toolkit",
+        "LabServant for submission",
+        "Faculty Data Steward"
+      ],
+      "contacts": ["HREC Secretary", "Faculty Data Steward"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["participant_risks", "subject_matter", "research_methods", "recruiting_participants"],
+      "triggers": ["hrec", "ethics_approval", "ethics_committee", "checklist", "ethics_application"]
+    },
+    {
+      "id": 26,
+      "name": "Data Protection Impact Assessment (DPIA)",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "human_subjects",
+      "summary": "May be needed for vulnerable participants and/or sensitive personal data. Complete DPIA checklist first to determine if full DPIA is required. Must be done before HREC approval.",
+      "what_is_it": "Helps determine impact of research on Human Research Subjects. Identifies privacy-related risks and includes protection measures in research design.",
+      "what_does_it_involve": "Start with DPIA checklist. If full DPIA needed, submit to privacy officer who assesses risks and describes mitigation measures. Researcher then implements these.",
+      "timeline": "4 weeks to 6 months depending on technology novelty, parties involved, residual risks, data scope, stakeholder dependencies.",
+      "how_to_reduce_timeline": "Proper preparation following DPIA guideline on Intranet. Good document management.",
+      "tools_guides": [
+        "TU Delft Privacy Team DPIA guidance",
+        "DPIA checklist",
+        "Faculty Data Steward"
+      ],
+      "contacts": ["Privacy Team (privacy-tud@tudelft.nl)", "Faculty Data Steward"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["data_privacy", "participant_risks", "subject_matter", "research_methods"],
+      "triggers": ["dpia", "impact_assessment", "vulnerable", "sensitive_data", "privacy_impact", "high_risk"]
+    },
+    {
+      "id": 27,
+      "name": "Device Report",
+      "is_prdw_plus": true,
+      "category": "permits_permissions",
+      "subcategory": "health_safety",
+      "summary": "Required when a device tested by Human Research Subjects is not CE-certified or used in a novel setup. Must have valid Device Report before HREC approval.",
+      "what_is_it": "Complete hazards checklist for typical and additional hazards. Include mitigation info. Remaining risks go in Informed Consent materials.",
+      "what_does_it_involve": "Faculty HSE advisor advises on preparation. Include signed report in HREC application.",
+      "timeline": "1-4 weeks depending on HSE advisor availability and report nature.",
+      "how_to_reduce_timeline": "Clear communication and planning in advance with HSE advisor.",
+      "tools_guides": ["Faculty HSE advisor"],
+      "contacts": ["Faculty HSE advisor"],
+      "relevant_phases": ["approval", "planning_setup"],
+      "relevant_risks": ["subject_matter"],
+      "triggers": ["device", "prototype", "ce_marking", "testing_device", "hardware", "equipment_testing"]
+    },
+    {
+      "id": 28,
+      "name": "HSE - Lab Safety",
+      "is_prdw_plus": true,
+      "category": "permits_permissions",
+      "subcategory": "health_safety",
+      "summary": "Specific rules for working in labs. If obtaining data from Human Research Participants in a lab, contact Faculty HSE expert.",
+      "what_is_it": "Multiple hazards: experimental setups, machinery, gases, cryogenic liquids, radiation, laser safety, PPE.",
+      "what_does_it_involve": "Faculty HSE guides on policies/procedures/trainings. Lab-manager or Area Supervisor advises on Risk Assessment via LabServant.",
+      "timeline": "Lab safety courses within a week. Research-specific timelines vary widely.",
+      "how_to_reduce_timeline": "Communicate with HSE advisor, area supervisor before devising research.",
+      "tools_guides": [
+        "LabServant (Docs > Safety Docs)",
+        "Faculty HSE expert"
+      ],
+      "contacts": ["Faculty HSE expert", "Lab-manager", "Area Supervisor"],
+      "relevant_phases": ["planning_setup", "execution"],
+      "relevant_risks": ["subject_matter"],
+      "triggers": ["lab", "laboratory", "lab_safety", "equipment", "hazard", "radiation", "laser"]
+    },
+    {
+      "id": 29,
+      "name": "HSE - Biosafety/Biosecurity",
+      "is_prdw_plus": true,
+      "category": "permits_permissions",
+      "subcategory": "health_safety",
+      "summary": "Biosafety covers containment of pathogens/toxins. Biosecurity covers securing high-risk pathogens and preventing misuse. Human tissue donors are Human Research Subjects.",
+      "what_is_it": "GMOs regulated by law. Human tissues covered by COREON Code. Pathogens in risk classes 3/4 have specific biosecurity requirements.",
+      "what_does_it_involve": "LabServant modules on biosafety/biosecurity. Consult HSE Biosafety contact.",
+      "timeline": "1 week to 12 months, or may not be possible. Depends on facility availability and GMO compliance organization.",
+      "how_to_reduce_timeline": "Only Biosafety level 1-2 possible. Level 1 has less strict requirements.",
+      "tools_guides": [
+        "LabServant biosafety/biosecurity modules",
+        "COREON Code of Conduct for Health Research (Dutch)"
+      ],
+      "contacts": ["HSE Biosafety contact", "Faculty HSE expert"],
+      "relevant_phases": ["identification", "proposal", "approval", "planning_setup"],
+      "relevant_risks": ["subject_matter"],
+      "triggers": ["biosafety", "biosecurity", "gmo", "pathogen", "human_tissue", "biological", "containment"]
+    },
+    {
+      "id": 30,
+      "name": "HSE - Field Safety",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "health_safety",
+      "summary": "Safety guidelines, training and Safety/Conduct Declaration required for fieldwork. Consider data security implications of research environment.",
+      "what_is_it": "Students and lecturers bear personal responsibility for health/safety during excursions, including free time.",
+      "what_does_it_involve": "Faculty HSE advisor advises on fieldwork preparation. Integrated Safety provides additional overseas advice.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Faculty HSE advisor",
+        "Student portal for travelling abroad",
+        "Integrated Safety (tu-iv@tudelft.nl)"
+      ],
+      "contacts": ["Faculty HSE advisor", "Integrated Safety (tu-iv@tudelft.nl)"],
+      "relevant_phases": ["planning_setup", "execution"],
+      "relevant_risks": ["location_risks", "subject_matter"],
+      "triggers": ["fieldwork", "field_research", "excursion", "outdoor", "field_trip", "on_site"]
+    },
+    {
+      "id": 31,
+      "name": "Integrated Safety - Location",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "health_safety",
+      "summary": "Mandatory Travel Safety training for students travelling abroad. Check security issues for destination countries. Dean approval needed for Orange/Red countries.",
+      "what_is_it": "No standard procedure for Orange/Red countries. Dean approval is the only option.",
+      "what_does_it_involve": "Travel Safety training sessions by Integrated Safety. Students must attend before travelling. Researchers encouraged.",
+      "timeline": "Difficult to assess for Orange/Red countries (exceptional cases). Dean decides.",
+      "how_to_reduce_timeline": "Plan research in Green or Yellow labeled countries where possible.",
+      "tools_guides": [
+        "Student portal",
+        "Ministry of Foreign Affairs travel advice (Dutch only)",
+        "Universities UK report on working internationally"
+      ],
+      "contacts": ["Integrated Safety", "Faculty Dean (for Orange/Red countries)"],
+      "relevant_phases": ["identification", "planning_setup"],
+      "relevant_risks": ["location_risks"],
+      "triggers": ["travel", "abroad", "overseas", "orange_country", "red_country", "dangerous", "security"]
+    },
+    {
+      "id": 32,
+      "name": "Information Security/Classification",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "Classify data for Confidentiality, Integrity, Availability (CIA) - Critical/High/Medium/Low. Essential for any research project.",
+      "what_is_it": "CIA: Confidentiality (limits access), Integrity (trustworthy/accurate), Availability (reliable access). Multiple dimensions from IP, data sharing, human subjects, knowledge security.",
+      "what_does_it_involve": "Early discussion with FISC to establish classification. Identify storage needs, third party security, future-proofing.",
+      "timeline": "Classification itself ~1-1.5 hours, preferably during proposal development. Related elements (KS, IP, Privacy) collectively take several weeks.",
+      "how_to_reduce_timeline": "Cannot skip this. Data classification is fundamental to any research project.",
+      "tools_guides": [
+        "FISC (Faculty Information Security Coordinator)",
+        "Topdesk for classification/storage info"
+      ],
+      "contacts": ["FISC (Faculty Information Security Coordinator)"],
+      "relevant_phases": ["proposal", "approval"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["classification", "confidential", "security", "cia", "data_security", "access_control"]
+    },
+    {
+      "id": 33,
+      "name": "Knowledge Security - Data",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "Balance openness and security. Be aware of what data might be sensitive and how it's managed throughout and beyond the research cycle.",
+      "what_is_it": "Care needed when working with partners and handling sensitive knowledge/technology due to geopolitical developments.",
+      "what_does_it_involve": "TU Delft Knowledge Security Advisory Team supports staff in assessing risks and applying laws/regulations.",
+      "timeline": "1-2 weeks depending on information completeness. Longer if external National Contact Point advice needed.",
+      "how_to_reduce_timeline": "Select non-sensitive research topics and/or avoid candidates with high affiliation risks.",
+      "tools_guides": [
+        "KS intranet pages",
+        "EU and Dutch Government guidance on Knowledge Security"
+      ],
+      "contacts": ["Knowledge Security Advisory Team"],
+      "relevant_phases": ["identification", "proposal", "execution"],
+      "relevant_risks": ["partners_collaboration", "data_privacy"],
+      "triggers": ["knowledge_security", "sensitive_knowledge", "geopolitical", "national_security"]
+    },
+    {
+      "id": 34,
+      "name": "Knowledge Security - Sanctions, Dual Use, Misuse",
+      "is_prdw_plus": true,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "International sanctions against certain countries/organizations/individuals. Strict EU rules on export of dual-use products/technology.",
+      "what_is_it": "North Korea and Iran sanctions especially relevant. Enhanced Supervision applies to limited disciplines. Export rules include transfer by email/cloud. Basic research and public domain tech are exempt.",
+      "what_does_it_involve": "Knowledge Security Advisory Team supports risk assessment. Classification request can go to CDIU if uncertain.",
+      "timeline": "1-2 weeks. CDIU statutory response period is 8 weeks.",
+      "how_to_reduce_timeline": "Select non-sensitive topics, avoid high-affiliation-risk candidates.",
+      "tools_guides": [
+        "sanctionsmap.eu",
+        "KS intranet pages",
+        "CDIU (Dutch Tax Authorities website)",
+        "EU guidance on misuse"
+      ],
+      "contacts": ["Knowledge Security Advisory Team", "CDIU"],
+      "relevant_phases": ["identification", "proposal"],
+      "relevant_risks": ["partners_collaboration", "data_privacy"],
+      "triggers": ["sanctions", "dual_use", "misuse", "export_control", "iran", "north_korea", "military"]
+    },
+    {
+      "id": 35,
+      "name": "Knowledge Security - Export Control Licence",
+      "is_prdw_plus": true,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "EU/NL regulation requiring export licence for specific goods, software, technology for military/nuclear/WMD applications. May apply to publications.",
+      "what_is_it": "Covers items essential for military, nuclear, WMD, missile technology, or human rights violation applications. TU Delft works on related software/knowledge.",
+      "what_does_it_involve": "Knowledge Security Advisory Team supports assessment.",
+      "timeline": "CDIU statutory period is 8 weeks. May take longer with incomplete info or high-risk applications.",
+      "how_to_reduce_timeline": "If export control licence needed, no means to reduce timescale.",
+      "tools_guides": [
+        "KS intranet pages",
+        "CDIU (Dutch Tax Authorities website)"
+      ],
+      "contacts": ["Knowledge Security Advisory Team", "CDIU"],
+      "relevant_phases": ["dissemination", "archiving"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["export_control", "export_licence", "controlled_goods", "publication_control"]
+    },
+    {
+      "id": 36,
+      "name": "Data Paragraph",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "Summary or preliminary DMP for funding proposals. Show awareness of data management importance and willingness to share data for reuse.",
+      "what_is_it": "Communicates data management awareness, planning, and willingness to make data available (or explains why not).",
+      "what_does_it_involve": "For NWO: 1) Data suitable for reuse? 2) Storage during research? 3) Long-term storage and third-party access? 4) Required facilities?",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Data Steward guidelines on data paragraph (NWO)",
+        "I&IC workflow for research proposals",
+        "Faculty Data Steward"
+      ],
+      "contacts": ["Faculty Data Steward", "I&IC"],
+      "relevant_phases": ["proposal"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["data_paragraph", "nwo_proposal", "funding_proposal", "data_section"]
+    },
+    {
+      "id": 37,
+      "name": "Data Management Plan (DMP)",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "Required for externally funded research, PhD candidates, and anyone collecting/processing data from Human Research Subjects. Use DMPOnline.",
+      "what_is_it": "Determines how data can be managed efficiently, effectively, securely. Reduces risk of data loss, breach, or obsolescence.",
+      "what_does_it_involve": "Use DMPOnline (dmponline.tudelft.nl). Cover: data description/collection, documentation/quality, storage/backup, legal/ethical requirements, data sharing/preservation, responsibilities/resources.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "TU Delft website on DMPs",
+        "DMPOnline (dmponline.tudelft.nl)",
+        "FISC for classification/storage",
+        "Faculty Data Steward"
+      ],
+      "contacts": ["Faculty Data Steward", "FISC"],
+      "relevant_phases": ["proposal", "approval", "planning_setup"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["dmp", "data_management_plan", "dmponline", "data_planning"]
+    },
+    {
+      "id": 38,
+      "name": "Compliant Tooling",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "Use only TU Delft-approved applications when processing personal data. Approved tools have undergone security and privacy checks.",
+      "what_is_it": "Advisory Committee on Educational Tooling provides overview of tools with advice on data responsibility, privacy/security risks, and alternatives.",
+      "what_does_it_involve": "Check TU Delft Tooling List for approved tools.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "TU Delft GDPR register and applications list",
+        "TU Delft Tooling List"
+      ],
+      "contacts": [],
+      "relevant_phases": ["planning_setup", "execution"],
+      "relevant_risks": ["data_privacy", "research_methods"],
+      "triggers": ["tools", "software", "application", "approved_tool", "compliant", "privacy_friendly"]
+    },
+    {
+      "id": 39,
+      "name": "Data Storage",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "Use Project Data (U:) drive for research data. SURFdrive and OneDrive not recommended as primary storage (access lost on departure). Not for highly confidential data.",
+      "what_is_it": "Different storage for active research vs long-term preservation. Consider data access, security, and Human Research Subject protection at each stage.",
+      "what_does_it_involve": "Request Project drive via TopDesk. Contact Data Steward for long-term preservation. ICT Servicedesk for special solutions.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Faculty Data Steward",
+        "Privacy Team",
+        "FISC",
+        "ICT Servicedesk"
+      ],
+      "contacts": ["Faculty Data Steward", "Privacy Team", "FISC", "ICT Servicedesk"],
+      "relevant_phases": ["planning_setup", "execution", "archiving"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["storage", "data_storage", "project_drive", "surfdrive", "onedrive", "backup"]
+    },
+    {
+      "id": 40,
+      "name": "Stored Data Access/Sharing",
+      "is_prdw_plus": false,
+      "category": "permits_permissions",
+      "subcategory": "data_access",
+      "summary": "TU Delft has repositories for storing and sharing research outputs. 4TU.Centre for Research Data maintains a data archive.",
+      "what_is_it": "4TU.Centre for Research Data offers access to research data from applied technical scientific research.",
+      "what_does_it_involve": "Contact Faculty Data Steward for long-term preservation, publication and sharing.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Faculty Data Steward",
+        "TU Delft Library repository",
+        "4TU data repository"
+      ],
+      "contacts": ["Faculty Data Steward"],
+      "relevant_phases": ["dissemination", "archiving", "data_access_reuse"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["repository", "4tu", "data_archive", "data_sharing", "long_term", "preservation"]
+    },
+    {
+      "id": 41,
+      "name": "HSE Budget",
+      "is_prdw_plus": true,
+      "category": "research_management",
+      "subcategory": "budget",
+      "summary": "Budget for HSE compliance: specialist materials, protections, procurement, additional insurance. May include specialist staff time.",
+      "what_is_it": "Costs for health/safety protection of researchers, participants, society, environment.",
+      "what_does_it_involve": "Early discussion with faculty HSE advisor on risk assessment through project phases.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["I&IC workflow", "Faculty HSE expert"],
+      "contacts": ["Faculty HSE advisor", "I&IC"],
+      "relevant_phases": ["proposal"],
+      "relevant_risks": ["subject_matter"],
+      "triggers": ["hse_budget", "safety_costs", "insurance_costs"]
+    },
+    {
+      "id": 42,
+      "name": "Data Management Budget",
+      "is_prdw_plus": true,
+      "category": "research_management",
+      "subcategory": "budget",
+      "summary": "Budget for data storage, management, licensing, archiving, sharing or tooling.",
+      "what_is_it": "Some data management costs may require specific budget and/or be eligible for funding.",
+      "what_does_it_involve": "Early discussion with Faculty Data Steward on data types, ownership, processing, storage, transfer, access.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["I&IC workflow", "Faculty Data Steward"],
+      "contacts": ["Faculty Data Steward", "I&IC"],
+      "relevant_phases": ["proposal"],
+      "relevant_risks": [],
+      "triggers": ["data_budget", "storage_costs", "data_management_costs"]
+    },
+    {
+      "id": 43,
+      "name": "Overall Research Budget",
+      "is_prdw_plus": true,
+      "category": "research_management",
+      "subcategory": "budget",
+      "summary": "Realistic costing during proposal development. Get expert advice to uncover unexpected costs (e.g., ATA Carnet for non-EU equipment shipping).",
+      "what_is_it": "Funding proposals need realistic costing. Get expert advice to find unexpected and avoid unnecessary costs.",
+      "what_does_it_involve": "Contract managers need to know about specific research costs from the outset.",
+      "timeline": "Not applicable.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["I&IC workflow"],
+      "contacts": ["I&IC", "Faculty Contract Manager"],
+      "relevant_phases": ["proposal"],
+      "relevant_risks": [],
+      "triggers": ["budget", "costing", "funding_proposal", "research_costs"]
+    },
+    {
+      "id": 44,
+      "name": "Insurance and Liability",
+      "is_prdw_plus": false,
+      "category": "research_management",
+      "subcategory": "budget",
+      "summary": "TU Delft insurance covers researchers, students, internships, volunteers, test subjects and research activities including in traffic.",
+      "what_is_it": "Various insurance policies for operational continuity, assistance and financial compensation.",
+      "what_does_it_involve": "Consult TU Delft Insurance Manual for specific situations.",
+      "timeline": "Not applicable.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["TU Delft Insurance Manual on staff intranet"],
+      "contacts": ["Insurance Manager (insurance@tudelft.nl)"],
+      "relevant_phases": ["proposal", "planning_setup"],
+      "relevant_risks": ["location_risks", "participant_risks"],
+      "triggers": ["insurance", "liability", "coverage", "accident", "damage", "compensation"]
+    },
+    {
+      "id": 45,
+      "name": "Compensating Volunteers",
+      "is_prdw_plus": false,
+      "category": "research_management",
+      "subcategory": "executing",
+      "summary": "No TU Delft policy yet. Consider: compensation level implications globally (e.g., crowdsourcing), tax requirements for NL residents, GDPR compliance when collecting tax info.",
+      "what_is_it": "Minimize coercion/undue influence in recruiting and obtaining consent. Follow Dutch government guidance on remunerating HRS in clinical trials.",
+      "what_does_it_involve": "Consult Dutch Government advice, peers, field experts. Check tax requirements with Faculty Finance Officer and Privacy Team.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": [
+        "Dutch Government info on tax/remuneration (Dutch only)",
+        "CCMO guidelines on compensating HRS in health research"
+      ],
+      "contacts": ["Faculty Finance Manager", "Privacy Team (privacy-tud@tudelft.nl)"],
+      "relevant_phases": ["planning_setup", "execution"],
+      "relevant_risks": ["location_risks", "recruiting_participants"],
+      "triggers": ["compensation", "payment", "remuneration", "volunteer_pay", "incentive", "reward", "crowdsourcing"]
+    },
+    {
+      "id": 46,
+      "name": "GDPR Register",
+      "is_prdw_plus": false,
+      "category": "research_management",
+      "subcategory": "executing",
+      "summary": "TU Delft maintains a register of what personal data is processed, why, how long stored, in which systems, and by which units.",
+      "what_is_it": "Overview of personal data processed by TU Delft. Faculties responsible for updating when their processes deviate from central ones.",
+      "what_does_it_involve": "Faculty secretaries know who enters data. Privacy Team assists and periodically checks.",
+      "timeline": "Not applicable.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["TU Delft GDPR Register & List of Applications", "Dutch Government advice on GDPR Register"],
+      "contacts": ["Faculty secretary", "Privacy Team"],
+      "relevant_phases": ["execution"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["gdpr_register", "register", "personal_data_overview", "processing_register"]
+    },
+    {
+      "id": 47,
+      "name": "Delivery of Actions in DMP",
+      "is_prdw_plus": false,
+      "category": "research_management",
+      "subcategory": "executing",
+      "summary": "DMP commitments must be implemented. When team members move elsewhere, amend the plan. Regular review until data deleted.",
+      "what_is_it": "Implementation may require regular review until data deleted.",
+      "what_does_it_involve": "Responsible Researcher ensures DMP commitments are met.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["Faculty Data Steward"],
+      "contacts": ["Faculty Data Steward"],
+      "relevant_phases": ["execution", "dissemination", "archiving", "data_access_reuse"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["dmp_execution", "dmp_delivery", "data_management_actions", "dmp_review"]
+    },
+    {
+      "id": 48,
+      "name": "Publishing Your Findings",
+      "is_prdw_plus": false,
+      "category": "research_management",
+      "subcategory": "executing",
+      "summary": "Disseminate, store and publish data according to Informed Consent agreements. Most journals require ethics approval demonstration.",
+      "what_is_it": "Publishers have Instructions for Authors including ethical requirements. Industry collaboration through COPE (Committee on Publishing Ethics).",
+      "what_does_it_involve": "Get advice from TU Delft Library, peers, and journal Instructions for Authors.",
+      "timeline": "No specific advice on timing.",
+      "how_to_reduce_timeline": null,
+      "tools_guides": ["TU Delft Open Publishing (Library@tudelft.nl)"],
+      "contacts": ["TU Delft Open Publishing (Library@tudelft.nl)"],
+      "relevant_phases": ["dissemination"],
+      "relevant_risks": ["data_privacy"],
+      "triggers": ["publishing", "journal", "publication", "paper", "disseminate", "open_access"]
+    },
+    {
+      "id": 49,
+      "name": "Exporting Equipment",
+      "is_prdw_plus": true,
+      "category": "research_management",
+      "subcategory": "executing",
+      "summary": "Equipment export has customs and knowledge security implications. ATA Carnet avoids import taxes. Export control violations carry significant personal risks.",
+      "what_is_it": "Finance: Customs obligations require ATA Carnet. Knowledge Security: carrying controlled equipment/data across borders without licence is a violation (potentially espionage).",
+      "what_does_it_involve": "Tax manager acquires ATA Carnet. Must use Customs Agent for export declarations. Declare controlled goods at every border crossing.",
+      "timeline": "ATA Carnet: up to 2 weeks. Export licence: 8 weeks. Customs Agent: ~2 weeks.",
+      "how_to_reduce_timeline": "No means to reduce if export control licence or ATA Carnet needed.",
+      "tools_guides": [
+        "Faculty Finance Manager",
+        "KS intranet pages"
+      ],
+      "contacts": ["Faculty Finance Manager", "Knowledge Security Advisory Team", "Tax Manager"],
+      "relevant_phases": ["planning_setup", "execution"],
+      "relevant_risks": ["location_risks"],
+      "triggers": ["export", "equipment_export", "ata_carnet", "customs", "shipping_equipment", "border"]
+    }
+  ],
+
+  "key_contacts": {
+    "privacy_team": {
+      "name": "TU Delft Privacy Team",
+      "email": "privacy-tud@tudelft.nl",
+      "handles": ["DPA", "JCA", "PDEA", "DPIA", "GDPR Register", "data sharing agreements"]
+    },
+    "data_steward": {
+      "name": "Faculty Data Steward",
+      "how_to_find": "Each faculty has a Data Steward. Check TU Delft website.",
+      "handles": ["DMP", "data classification", "data sharing", "data storage", "FAIR data", "informed consent advice"]
+    },
+    "contract_manager": {
+      "name": "Faculty Contract Manager",
+      "how_to_find": "Staff Intranet",
+      "handles": ["IP", "NDA", "collaboration agreements", "funding agreements", "data sharing agreements"]
+    },
+    "hrec": {
+      "name": "Human Research Ethics Committee",
+      "how_to_find": "HREC web pages, submit via LabServant",
+      "handles": ["Ethics approval", "HREC checklist", "informed consent review"]
+    },
+    "fisc": {
+      "name": "Faculty Information Security Coordinator (FISC)",
+      "how_to_find": "TU Delft website",
+      "handles": ["Data classification", "information security", "storage solutions"]
+    },
+    "hse": {
+      "name": "Faculty HSE Expert",
+      "how_to_find": "Staff intranet",
+      "handles": ["Lab safety", "biosafety", "field safety", "device reports", "Nagoya Protocol"]
+    },
+    "iic": {
+      "name": "Innovation & Impact Centre (I&IC)",
+      "handles": ["Funding advice", "partnership advice", "consortium building", "IP management"]
+    },
+    "knowledge_security": {
+      "name": "Knowledge Security Advisory Team",
+      "how_to_find": "KS intranet pages",
+      "handles": ["Sanctions", "dual use", "export control", "sensitive knowledge"]
+    },
+    "integrated_safety": {
+      "name": "Integrated Safety",
+      "email": "tu-iv@tudelft.nl",
+      "handles": ["Travel safety", "location security", "overseas research"]
+    },
+    "insurance": {
+      "name": "Insurance Manager",
+      "email": "insurance@tudelft.nl",
+      "handles": ["Insurance coverage", "liability questions"]
+    },
+    "open_publishing": {
+      "name": "TU Delft Open Publishing",
+      "email": "Library@tudelft.nl",
+      "handles": ["Open access publishing", "FAIR data"]
+    }
+  },
+
+  "decision_logic": {
+    "description": "Use these questions to determine which items are relevant to a researcher's situation",
+    "triage_questions": [
+      {
+        "id": "q_phase",
+        "question": "What phase is your research in?",
+        "options": ["identification", "proposal", "approval", "planning_setup", "execution", "dissemination", "archiving", "data_access_reuse", "evaluation"],
+        "maps_to": "research_phases"
+      },
+      {
+        "id": "q_data_type",
+        "question": "What type of data are you collecting from human subjects?",
+        "options": ["interviews", "surveys", "product_testing", "social_media", "third_party_dataset", "medical_clinical", "biological_samples", "behavioral_observation", "other"],
+        "relevance": {
+          "medical_clinical": [24, 29],
+          "biological_samples": [12, 29],
+          "third_party_dataset": [13, 14, 15, 16, 17],
+          "product_testing": [27],
+          "all": [21, 25, 37]
+        }
+      },
+      {
+        "id": "q_partners",
+        "question": "Are you working with external partners (industry, other universities, international)?",
+        "options": ["no_partners", "dutch_academic", "dutch_industry", "eu_partner", "non_eu_partner"],
+        "relevance": {
+          "dutch_industry": [10, 18, 23],
+          "eu_partner": [13, 14, 15, 18, 23],
+          "non_eu_partner": [13, 14, 15, 16, 17, 18, 22, 23, 33, 34],
+          "dutch_academic": [14, 15, 18]
+        }
+      },
+      {
+        "id": "q_participants",
+        "question": "Who are your research participants?",
+        "options": ["adults_nl", "adults_eu", "adults_non_eu", "minors", "vulnerable_groups", "patients"],
+        "relevance": {
+          "minors": [21, 22, 25, 26],
+          "vulnerable_groups": [21, 25, 26],
+          "patients": [21, 24, 25, 26],
+          "adults_non_eu": [22, 31],
+          "all": [21, 25]
+        }
+      },
+      {
+        "id": "q_location",
+        "question": "Where will the research take place?",
+        "options": ["netherlands", "eu", "non_eu_safe", "non_eu_risk"],
+        "relevance": {
+          "non_eu_safe": [22, 30, 31],
+          "non_eu_risk": [22, 30, 31, 33, 34],
+          "eu": [22]
+        }
+      },
+      {
+        "id": "q_funding",
+        "question": "What is your funding source?",
+        "options": ["horizon_europe", "nwo", "industry", "internal", "other"],
+        "relevance": {
+          "horizon_europe": [1, 2, 3, 4, 5, 19, 36],
+          "nwo": [3, 6, 19, 36],
+          "industry": [10, 19, 23]
+        }
+      },
+      {
+        "id": "q_sensitive",
+        "question": "Does your research involve sensitive data or topics?",
+        "options": ["health_data", "political_opinions", "religious_beliefs", "sexual_orientation", "ethnic_data", "genetic_data", "biometric_data", "criminal_data", "not_sensitive"],
+        "relevance": {
+          "health_data": [24, 26],
+          "genetic_data": [12, 26, 29],
+          "biometric_data": [26],
+          "all_sensitive": [26, 32]
+        }
+      },
+      {
+        "id": "q_devices",
+        "question": "Will participants interact with any devices or prototypes?",
+        "options": ["yes_ce_certified", "yes_not_ce_certified", "yes_novel_setup", "no"],
+        "relevance": {
+          "yes_not_ce_certified": [27, 28],
+          "yes_novel_setup": [27, 28]
+        }
+      },
+      {
+        "id": "q_student",
+        "question": "Is this research part of a student project (MSc thesis/internship)?",
+        "options": ["yes_with_company", "yes_academic_only", "no"],
+        "relevance": {
+          "yes_with_company": [11, 20],
+          "yes_academic_only": [20]
+        }
+      }
+    ]
+  }
+}
