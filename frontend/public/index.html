@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color: #0a0c1a; margin: 0; padding: 0;">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0c1a" />
+    <meta
+      name="description"
+      content="PDF Tools - Extract, merge, compress, and annotate PDFs"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <title>PDFWorks - PDF Tools Simplified</title>
+    <!-- CRITICAL: This runs BEFORE anything else -->
+    <style>
+      /* Force dark background at the absolute root */
+      html, body, #root {
+        background-color: #0a0c1a !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        min-height: 100vh !important;
+        width: 100% !important;
+      }
+      
+      /* Hide any white flash completely */
+      body {
+        background-color: #0a0c1a !important;
+        display: block;
+      }
+      
+      #root {
+        background-color: #0a0c1a !important;
+        isolation: isolate;
+      }
+      
+      /* Ensure no white shows during loading */
+      * {
+        background-color: transparent;
+      }
+    </style>
+  </head>
+  <!-- Set body with inline styles for maximum precedence -->
+  <body style="background-color: #0a0c1a; margin: 0; padding: 0; min-height: 100vh; width: 100%;">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <!-- Root div with solid dark background -->
+    <div id="root" style="background-color: #0a0c1a; min-height: 100vh; width: 100%; display: block;"></div>
+  </body>
+</html>
